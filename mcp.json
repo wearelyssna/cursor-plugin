@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lyssna": {
+      "type": "http",
+      "url": "https://mcp.lyssna.com/mcp",
+      "auth": {
+        "CLIENT_ID": "lyssna-cursor"
+      }
+    }
+  }
+}
