@@ -1,16 +1,16 @@
 {
   "name": "lyssna",
   "displayName": "Lyssna",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Explore study results, summarize responses, and answer questions about your research.",
+  "description": "Ask questions across your user research, build and edit usability tests, surveys, and interviews, and plan recruitment.",
   "author": {
     "name": "Lyssna",
     "email": "support@lyssna.com"
   },
-  "homepage": "https://help.lyssna.com/en/articles/16071364-lyssna-mcp-server-beta",
+  "homepage": "https://help.lyssna.com/en/articles/16071364-lyssna-mcp-server",
   "repository": "https://github.com/wearelyssna/cursor-plugin",
   "license": "MIT",
   "logo": "assets/logo.svg",
